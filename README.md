@@ -9,3 +9,5 @@ Perpustakaan adalah aplikasi perpustakaan berbasis Python untuk mengelola data b
 
 # Ini Flowchart
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/flowchart%20perpustakaan.png)
+
+! untuk algoritma, pseucode, dan codingannya ada di atas filenya !

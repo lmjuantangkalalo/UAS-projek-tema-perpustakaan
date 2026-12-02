@@ -6,22 +6,38 @@ No Absen : 18
 library adalah aplikasi perpustakaan berbasis Python untuk mengelola data buku, anggota, peminjaman, pengembalian, dan denda secara digital. Tujuannya membantu pustakawan bekerja lebih cepat, rapi, dan akurat. Manfaatnya: pencarian buku mudah, data aman dari kesalahan, denda dihitung otomatis, dan laporan cepat dibuat.
 
 # Ini mock up (UI/UX) tema perpustakaan
-[Lihat Desain Mockup Figma versi full ](https://www.figma.com/design/SXbVTUZP9fwhvqewfq4P56/Website-perpustakaan?t=J3PNgr1qqiGsFxMG-1)
-1. Login
+[Lihat Desain Mockup Figma versi full](https://www.figma.com/design/SXbVTUZP9fwhvqewfq4P56/Website-perpustakaan?t=J3PNgr1qqiGsFxMG-1)
+
+### 1. Login
+Pengguna memasukkan kredensial untuk masuk ke sistem aplikasi perpustakaan.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084342.png)
-2. Beranda
+
+### 2. Beranda
+Menampilkan halaman utama dan menu akses cepat ke fitur pengelolaan perpustakaan.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084407.png)
-3. Lihat buku
+
+### 3. Lihat Buku
+Menampilkan daftar koleksi buku beserta informasi detail dan status ketersediaannya.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084450.png)
-4. peminjaman buku
+
+### 4. Peminjaman Buku
+Mencatat transaksi peminjaman buku oleh anggota perpustakaan secara digital.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084511.png)
-5. pengembalian dan hitung denda
+
+### 5. Pengembalian dan Hitung Denda
+Memproses pengembalian buku sekaligus menghitung denda otomatis jika melewati batas waktu.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084620.png)
-6. tambah buku
+
+### 6. Tambah Buku
+Form input untuk menambahkan data buku baru ke dalam database perpustakaan.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084635.png)
-7. ubah buku
+
+### 7. Ubah Buku
+Form edit untuk memperbarui informasi buku yang sudah tersimpan di sistem.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084726.png)
-8. hapus buku
+
+### 8. Hapus Buku
+Menghapus data buku yang sudah tidak digunakan atau salah input dari katalog.
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084745.png)
 
 # Use case

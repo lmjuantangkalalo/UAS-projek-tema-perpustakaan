@@ -6,7 +6,7 @@
 library adalah aplikasi perpustakaan berbasis Python untuk mengelola data buku, anggota, peminjaman, pengembalian, dan denda secara digital. Tujuannya membantu pustakawan bekerja lebih cepat, rapi, dan akurat. Manfaatnya: pencarian buku mudah, data aman dari kesalahan, denda dihitung otomatis, dan laporan cepat dibuat.
 
 # Ini mock up (UI/UX) tema perpustakaan
-[Lihat Desain Mockup Figma versi full](https://www.figma.com/design/SXbVTUZP9fwhvqewfq4P56/Website-perpustakaan?t=J3PNgr1qqiGsFxMG-1)
+[Lihat Desain Mockup Figma versi full](https://www.figma.com/design/SXbVTUZP9fwhvqewfq4P56/Website-perpustakaan?node-id=0-1&p=f&t=QS0dedLwbwM0dXhm-0)
 
 ### 1. Login
 Pengguna memasukkan kredensial untuk masuk ke sistem aplikasi perpustakaan.

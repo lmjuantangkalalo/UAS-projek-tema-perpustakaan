@@ -1,6 +1,6 @@
-Nama : Laode Muhamad Juan Tangkalalo
-Kelas : X - PPLG
-No Absen : 18
+### Nama : Laode Muhamad Juan Tangkalalo
+### Kelas : X - PPLG
+### No Absen : 18
 
 # Aplikasi Library
 library adalah aplikasi perpustakaan berbasis Python untuk mengelola data buku, anggota, peminjaman, pengembalian, dan denda secara digital. Tujuannya membantu pustakawan bekerja lebih cepat, rapi, dan akurat. Manfaatnya: pencarian buku mudah, data aman dari kesalahan, denda dihitung otomatis, dan laporan cepat dibuat.
@@ -42,3 +42,7 @@ Menghapus data buku yang sudah tidak digunakan atau salah input dari katalog.
 
 # Use case
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/Use%20case%20perpustakaan%20(fix).drawio.png)
+
+code python ada di file perpustakaan.py
+# output koding
+![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/output%20perpustakaan.png)

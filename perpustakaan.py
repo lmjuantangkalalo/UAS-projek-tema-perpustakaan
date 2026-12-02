@@ -163,10 +163,12 @@ while True:
             denda = 15000
             total += denda
             uang = total
+            print("buku anda robek dan harus bayar denda Rp 15000")
         if kondisi in ("rusak") :
             denda = 25000
             total += denda
             uang = total
+            print("buku anda rusak dan harus bayar denda Rp 25000")
         if waktu <= 20 and kondisi in ("bagus") :
             print("Anda pengembalian waktu yang tepat dan dan bagus\n")
         else :

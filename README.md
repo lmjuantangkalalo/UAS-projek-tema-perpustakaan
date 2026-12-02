@@ -7,7 +7,6 @@ library adalah aplikasi perpustakaan berbasis Python untuk mengelola data buku, 
 
 # Ini mock up (UI/UX) tema perpustakaan
 [Lihat Desain Mockup Figma versi full ](https://www.figma.com/design/SXbVTUZP9fwhvqewfq4P56/Website-perpustakaan?t=J3PNgr1qqiGsFxMG-1)
-
 1. Login
 ![](https://github.com/lmjuantangkalalo/UAS-projek-tema-perpustakaan/blob/main/mockup/Screenshot%202026-12-02%20084342.png)
 2. Beranda
